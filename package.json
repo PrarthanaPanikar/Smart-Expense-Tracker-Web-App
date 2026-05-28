@@ -1,0 +1,14 @@
+{
+  "name": "smart-expense-tracker-web-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Smart Expense Tracker Web App (MERN) - course project",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev": "npm --prefix server run dev",
+    "dev:all": "npm --prefix server run dev:all",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server run start"
+  }
+}
+
